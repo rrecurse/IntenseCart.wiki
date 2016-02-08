@@ -580,7 +580,6 @@ A home page example file is outlined below. In this case, there were homepage sp
 </html>
 
 ```
-
 You will now need to create your databases.
 
 The first one you need to create must be named IXcore 
@@ -592,6 +591,6 @@ Use the included IXcore.sql dump file to create your schema:
 
 Then create your main database and import the sql dump file
 
-> mysqldump -u root -p yourdatabase < yourdatabase.sql
+> mysqldump -u root -p yourdatabase < IXdatabase.sql
 
 Once the databases are setup, you can then enter your admin area and begin to configure your store.
