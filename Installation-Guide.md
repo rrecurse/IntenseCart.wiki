@@ -1,11 +1,18 @@
-IntenseCart eCommerce Platform v1.5.0 - Installation Guide
+IntenseCart eCommerce Platform v1.5.0 :: Installation Guide
 =====================================
 
-IntenseCart works by centralizing your IXcore directory for use among your server users. For example, all users with the appropriate symlinks in their /home/[theuser] directories will have the capability to run intenseCart store fronts. Simply build the file structure needed to use IntenseCart. This includes symlinks such as /home/[theuser]/public_html/core/ which would point to your IXcore directory. 
+IntenseCart works by centralizing a directory, in this case /IXcore/, for use among your server users. For example, all users with the appropriate symlinks in their /home/[theuser]/public_html/ directories will have the capability to run intenseCart store-fronts. Simply build the file structure needed to use IntenseCart inside a user's /home/[theuser]/ directory and viola! - the user is now IntenseCart capable! Useful for multiple sites on a single server.
 
 Remember to replace [theuser] with your actual user. ***Example:*** /home/foo/, where foo replaces [theuser]
 
-In this version, we've placed our IXcore directory inside /usr/share/. So your symlink would point to /usr/share/IXcore.
+In this version, we've placed our /IXcore/ directory inside /usr/share/. So your symlink would point to **/usr/share/IXcore.**
+
+This assumes your user is already created inside /home/. If not, please run 
+> useradd [theuser]
+
+This will create the user inside /home/
+
+If your file system is already in place, modify the following commands to suit your file locations:
 
 > mkdir /home/[theuser]/public_html
 
@@ -174,7 +181,7 @@ NameVirtualHost [YOURIPADDRESS]:443
 
 Now that we have IntenseCart configured, we'll need to create a few more front end directories and default files.
 
-Please create the following directories /home/[theuser]/public_html/
+Please create the following directories inside /home/[theuser]/public_html/
 
 > mkdir /home/[theuser]/public_html/layout/
 
@@ -194,7 +201,7 @@ And inside /home/[theuser]/public_html/layout/ add a file called index_0.php.htm
 
 > touch /home/[theuser]/public_html/layout/index_0.php.html
 
-A home page example file is outlined below. In this case, there were homepage specific features and structure needed, but normally your tables and design elements would be defined in your templates folder inside /layout/
+A home page example file is outlined below. In this case, there were homepage specific features and structure needed, but normally your tables and design elements would be defined in your templates folder inside /layout/. We show this to display the flexibility of the templating system. We will go through the templating system and engine in a different section.
 
 ```
 <!DOCTYPE html>
