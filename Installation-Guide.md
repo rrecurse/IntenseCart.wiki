@@ -581,4 +581,17 @@ A home page example file is outlined below. In this case, there were homepage sp
 
 ```
 
-Detailed and advanced configuration options will be made available via the Wiki.
+You will now need to create your databases.
+
+The first one you need to create must be named IXcore 
+(if you decide to change it, you will need to find all references to it across the codebase)
+
+Use the included IXcore.sql dump file to create your schema:
+
+> mysqldump -u root -p IXcore < IXcore.sql
+
+Then create your main database and import the sql dump file
+
+> mysqldump -u root -p yourdatabase < yourdatabase.sql
+
+Once the databases are setup, you can then enter your admin area and begin to configure your store.
