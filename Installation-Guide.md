@@ -623,7 +623,6 @@ If you need support, please contact us at [support@intensecart.com](mailto:suppo
 Contributions
 -------------
 
-We are including this in the open source repository to assure you of our commitment to quality, but also with the hopes that you will contribute back to
-helping keep the project alive. 
+We are including this in an open source repository in hopes that you will contribute and help keep the project alive. 
 
-The easiest way to do so is to file bugs and include a test case.
+The easiest way to do so is to file bugs and include a test case with your pull requests.
